@@ -5,8 +5,8 @@ manual-changelog:
   markup-type: markdown
 
 required-dependencies:
-  - big-wigs
-  - little-wigs
+  - bigwigs
+  - littlewigs
 
 ignore:
   - README.md
