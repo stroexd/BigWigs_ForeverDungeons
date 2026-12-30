@@ -10,6 +10,7 @@
 ## Dependencies: BigWigs, LittleWigs_Forever
 ## SavedVariables: BigWigsForeverDungeonsDB
 ## X-Category: Party
+## X-Curse-Project-ID: 1920077
 ## X-License: MIT
 ## X-BigWigs-Minimum: 434
 ## X-BigWigs-LoadOn-CoreEnabled: 1
