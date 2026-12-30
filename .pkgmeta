@@ -1,0 +1,12 @@
+package-as: BigWigs_ForeverDungeons
+
+manual-changelog:
+  filename: CHANGELOG.md
+  markup-type: markdown
+
+required-dependencies:
+  - big-wigs
+  - little-wigs
+
+ignore:
+  - README.md

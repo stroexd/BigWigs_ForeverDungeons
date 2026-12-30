@@ -1,0 +1,48 @@
+## Interface: 16001
+## AllowLoadGameType: camelot
+## Title: BigWigs [|cffeda55fForever Dungeons|r]
+## Notes: Timers and warnings for the dungeon bosses of WoW: Forever. Extends BigWigs and LittleWigs.
+## Notes-deDE: Timer und Warnungen für die Dungeonbosse von WoW: Forever. Erweitert BigWigs und LittleWigs.
+## Author: Stroe
+## Version: @project-version@
+## IconTexture: Interface\AddOns\BigWigs\Media\Icons\minimap_party.tga
+## LoadOnDemand: 1
+## Dependencies: BigWigs, LittleWigs_Forever
+## SavedVariables: BigWigsForeverDungeonsDB
+## X-Category: Party
+## X-License: MIT
+## X-BigWigs-Minimum: 434
+## X-BigWigs-LoadOn-CoreEnabled: 1
+## X-BigWigs-LoadOn-InstanceId: 33, 34, 36, 43, 47, 48, 70, 90, 109, 129, 189, 209, 229, 230, 289, 329, 349, 389, 429, 2959, 2970, 2974, 2994, 2998, 2999, 3001, 3039, 3065
+
+Locale.lua
+Data\Names.deDE.lua
+Core.lua
+Data\ShadowfangKeep.lua
+Data\StormwindStockade.lua
+Data\Deadmines.lua
+Data\WailingCaverns.lua
+Data\RazorfenKraul.lua
+Data\BlackfathomDeeps.lua
+Data\Uldaman.lua
+Data\Gnomeregan.lua
+Data\SunkenTemple.lua
+Data\RazorfenDowns.lua
+Data\ScarletMonastery.lua
+Data\ZulFarrak.lua
+Data\BlackrockSpire.lua
+Data\BlackrockDepths.lua
+Data\Scholomance.lua
+Data\Stratholme.lua
+Data\Maraudon.lua
+Data\RagefireChasm.lua
+Data\DireMaul.lua
+Data\CityofDalaran.lua
+Data\TheDrownedCity.lua
+Data\BlackmawHold.lua
+Data\AlcazPrison.lua
+Data\ExcavationSiteWetlands.lua
+Data\RuinsofLordaeron.lua
+Data\TheShapersTerrace.lua
+Data\KroldokStronghold.lua
+Data\TheHallofThanes.lua
