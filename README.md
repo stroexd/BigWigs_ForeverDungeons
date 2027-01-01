@@ -2,9 +2,11 @@
 
 Adds the dungeon bosses of WoW: Forever to BigWigs. LittleWigs currently only has the Pyroguard Emberseer spawn timer there.
 
+Unofficial, not made by the BigWigs team.
+
 - 244 bosses in 28 dungeons, listed in `/bw` under LittleWigs, each ability with its own options
 - Cooldown bars, cast bars, messages with the real spell name and icon, sounds
-- Sounds and dispel type for debuffs on you
+- Sounds for debuffs on you, and the menu shows which of them can be dispelled
 - English and German
 
 Needs BigWigs and LittleWigs. Keep enemy nameplates on, or target the boss: the game only reports casts of units you can see.
